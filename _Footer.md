@@ -1,1 +1,1 @@
-# foot
+[new](new page)
